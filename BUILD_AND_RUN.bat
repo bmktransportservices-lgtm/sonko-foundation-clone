@@ -1,10 +1,10 @@
 @echo off
-REM Mike Sonko Foundation - Production Build & Run
+REM African Village Foundation - Production Build & Run
 REM This script builds and runs the production version
 
 echo.
 echo ╔════════════════════════════════════════════════════════════╗
-echo ║  Mike Sonko Foundation - Production Build                  ║
+echo ║  African Village Foundation - Production Build             ║
 echo ╚════════════════════════════════════════════════════════════╝
 echo.
 

@@ -1,9 +1,9 @@
-# Mike Sonko Foundation - Project Launcher (PowerShell)
+# African Village Foundation - Project Launcher (PowerShell)
 # This script starts the development server with helpful utilities
 
 Write-Host @"
 ╔════════════════════════════════════════════════════════════╗
-║  Mike Sonko Foundation - Development Server Launcher       ║
+║  African Village Foundation - Development Server Launcher   ║
 ╚════════════════════════════════════════════════════════════╝
 
 "@ -ForegroundColor Cyan

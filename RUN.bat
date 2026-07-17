@@ -1,10 +1,10 @@
 @echo off
-REM Mike Sonko Foundation - Project Launcher
+REM African Village Foundation - Project Launcher
 REM This batch file starts the development server
 
 echo.
 echo ╔════════════════════════════════════════════════════════════╗
-echo ║  Mike Sonko Foundation - Development Server Launcher       ║
+echo ║  African Village Foundation - Development Server Launcher  ║
 echo ╚════════════════════════════════════════════════════════════╝
 echo.
 
