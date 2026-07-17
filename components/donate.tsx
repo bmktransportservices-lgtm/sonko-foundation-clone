@@ -59,6 +59,13 @@ export function Donate() {
   async function handleDonate() {
     if (!phone.trim() || phone.trim().length < 9) {
       setError("Enter a valid Safaricom number (e.g. 0712345678).")
+      setStep("phone")
+      return
+    }
+
+    if (!activeAmount || activeAmount < 1) {
+      setError("Enter a valid donation amount before continuing.")
+      setStep("form")
       return
     }
 
@@ -81,7 +88,7 @@ export function Donate() {
       if (!res.ok) {
         setError(data.error || "Could not start the payment.")
         setSubmitting(false)
-        setStep("form")
+        setStep("phone")
         return
       }
 
@@ -91,7 +98,7 @@ export function Donate() {
     } catch {
       setError("Network error. Please check your connection and try again.")
       setSubmitting(false)
-      setStep("form")
+      setStep("phone")
     }
   }
 
@@ -192,7 +199,14 @@ export function Donate() {
 
                 <Button
                   size="lg"
-                  onClick={() => setStep("phone")}
+                  onClick={() => {
+                    if (!activeAmount || activeAmount < 1) {
+                      setError("Enter a valid donation amount before continuing.")
+                      return
+                    }
+                    setError(null)
+                    setStep("phone")
+                  }}
                   className="mt-5 w-full rounded-full bg-accent text-base font-semibold text-accent-foreground hover:bg-accent/90"
                 >
                   Donate KES {Math.max(activeAmount || 0, 0).toLocaleString()}

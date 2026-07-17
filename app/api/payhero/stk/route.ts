@@ -28,8 +28,11 @@ export async function POST(req: NextRequest) {
     }
 
     const reference = `MSF-${Date.now()}-${Math.floor(Math.random() * 1000)}`
-    const origin = req.nextUrl.origin
-    const callbackUrl = `${origin}/api/payhero/callback`
+    const callbackBaseUrl =
+      process.env.APP_URL?.trim() ||
+      process.env.NEXT_PUBLIC_APP_URL?.trim() ||
+      req.nextUrl.origin
+    const callbackUrl = new URL("/api/payhero/callback", callbackBaseUrl).toString()
 
     // Create payment record before initiating STK
     paymentStorage.createPayment(reference, normalized, numericAmount, programme)
