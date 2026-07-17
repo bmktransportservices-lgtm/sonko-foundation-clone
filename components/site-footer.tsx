@@ -21,6 +21,12 @@ const linkGroups = [
   },
 ]
 
+const socialLinks = [
+  { href: "https://africanvillagefoundation.org", label: "Visit our website", icon: Globe },
+  { href: "mailto:hello@africanvillagefoundation.org?subject=Support%20Request", label: "Email us", icon: Mail },
+  { href: "tel:+254106355239", label: "Call us", icon: Send },
+]
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-card">
@@ -33,7 +39,7 @@ export function SiteFooter() {
               </span>
               <span className="flex flex-col leading-none">
                 <span className="font-heading text-base font-semibold text-foreground">
-                  Mike Sonko Foundation
+                  African Village Foundation
                 </span>
                 <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
                   Dignity &amp; Opportunity
@@ -45,11 +51,11 @@ export function SiteFooter() {
               healthcare, and grassroots empowerment across Kenya.
             </p>
             <div className="mt-5 flex gap-3">
-              {[Globe, Send, Mail].map((Icon, i) => (
+              {socialLinks.map(({ href, label, icon: Icon }) => (
                 <a
-                  key={i}
-                  href="#"
-                  aria-label="Social media link"
+                  key={label}
+                  href={href}
+                  aria-label={label}
                   className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
                 >
                   <Icon className="h-4 w-4" />
@@ -78,7 +84,7 @@ export function SiteFooter() {
             </div>
           ))}
 
-          <div>
+          <div id="contact">
             <h3 className="font-heading text-sm font-semibold uppercase tracking-wide text-foreground">
               Contact
             </h3>
@@ -89,11 +95,15 @@ export function SiteFooter() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-primary" />
-                +254 700 000 000
+                <a href="tel:+254106355239" className="transition-colors hover:text-foreground">
+                  +254106355239
+                </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-primary" />
-                hello@sonkofoundation.org
+                <a href="mailto:hello@africanvillagefoundation.org" className="transition-colors hover:text-foreground">
+                  hello@africanvillagefoundation.org
+                </a>
               </li>
             </ul>
           </div>
@@ -101,14 +111,14 @@ export function SiteFooter() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 text-sm text-muted-foreground sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} Mike Sonko Foundation. All rights
+            &copy; {new Date().getFullYear()} African Village Foundation. All rights
             reserved.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="transition-colors hover:text-foreground">
+            <a href="mailto:hello@africanvillagefoundation.org?subject=Privacy%20Policy%20Request" className="transition-colors hover:text-foreground">
               Privacy Policy
             </a>
-            <a href="#" className="transition-colors hover:text-foreground">
+            <a href="mailto:hello@africanvillagefoundation.org?subject=Terms%20Request" className="transition-colors hover:text-foreground">
               Terms
             </a>
           </div>

@@ -23,7 +23,7 @@ export function SiteHeader() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-heading text-base font-semibold tracking-tight text-foreground">
-              Mike Sonko Foundation
+              African Village Foundation
             </span>
             <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
               Dignity &amp; Opportunity

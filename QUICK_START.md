@@ -1,4 +1,4 @@
-# 🎉 Mike Sonko Foundation - LIVE & OPERATIONAL
+# 🎉 African Village Foundation - LIVE & OPERATIONAL
 
 ## ✅ DEPLOYMENT COMPLETE
 
@@ -179,7 +179,7 @@ For detailed information, see:
 
 ## 🚀 YOU'RE ALL SET!
 
-Everything is working! Your Mike Sonko Foundation app is:
+Everything is working! Your African Village Foundation app is:
 - ✅ Deployed
 - ✅ Running
 - ✅ Processing real M-Pesa payments

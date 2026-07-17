@@ -1,6 +1,6 @@
 # 🚀 Quick Start - PayHero Integration Complete!
 
-The Sonko Foundation app is now fully integrated with PayHero for M-Pesa payments.
+The African Village Foundation app is now fully integrated with PayHero for M-Pesa payments.
 
 ## ⚡ Get Started in 3 Steps
 

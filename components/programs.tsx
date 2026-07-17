@@ -2,19 +2,19 @@
 
 const programs = [
   {
-    image: "/images/program-rescue.png",
+    image: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80",
     tag: "Emergency Relief",
     title: "Rescue & Rapid Response",
     body: "Our rescue teams deliver food, shelter, and emergency aid to families hit by fire, flood, and crisis — often within hours.",
   },
   {
-    image: "/images/program-education.png",
+    image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80",
     tag: "Education",
     title: "Scholarships & Schools",
     body: "We fund school fees, uniforms, and learning materials so children can stay in class and chase brighter futures.",
   },
   {
-    image: "/images/program-healthcare.png",
+    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80",
     tag: "Healthcare",
     title: "Community Health Outreach",
     body: "Mobile clinics and medical camps bring free checkups, maternal care, and treatment to underserved neighborhoods.",
@@ -23,7 +23,7 @@ const programs = [
 
 export function Programs() {
   return (
-    <section id="programs">
+    <section id="programs" className="bg-[linear-gradient(180deg,rgba(255,255,255,0.55),rgba(247,244,236,0.82))]">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
@@ -31,7 +31,7 @@ export function Programs() {
               What We Do
             </span>
             <h2 className="mt-3 text-balance font-heading text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
-              Programs that meet people where they are.
+              Programs that meet children and families where they are.
             </h2>
           </div>
           <p className="max-w-sm text-pretty leading-relaxed text-muted-foreground">
@@ -44,7 +44,7 @@ export function Programs() {
           {programs.map((program) => (
             <article
               key={program.title}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-shadow hover:shadow-md"
+              className="group flex flex-col overflow-hidden rounded-[1.6rem] border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
               <div className="overflow-hidden">
                 <img

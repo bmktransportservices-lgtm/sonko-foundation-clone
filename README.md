@@ -1,1 +1,1 @@
-# Mike Sonko Foundation
+# African Village Foundation

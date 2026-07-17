@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Mike Sonko Foundation | Dignity & Opportunity',
+  title: 'African Village Foundation | Dignity & Opportunity',
   description:
-    'The Mike Sonko Foundation champions social progress through rapid relief, education, healthcare, and economic empowerment — creating a Kenya where compassion meets opportunity and every life matters.',
+    'The African Village Foundation champions social progress through rapid relief, education, healthcare, and economic empowerment — creating a Kenya where compassion meets opportunity and every life matters.',
   generator: 'v0.app',
   icons: {
     icon: [

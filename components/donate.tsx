@@ -199,7 +199,7 @@ export function Donate() {
                   {frequency === "monthly" ? " / month" : ""}
                 </Button>
                 <p className="mt-3 text-center text-xs text-muted-foreground">
-                  Secure giving. The Mike Sonko Foundation is a registered nonprofit.
+                  Secure giving. The African Village Foundation is a registered nonprofit.
                 </p>
               </>
             )}

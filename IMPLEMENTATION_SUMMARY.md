@@ -2,7 +2,7 @@
 
 ## 📋 Overview
 
-The Sonko Foundation app has been fully integrated with PayHero's M-Pesa payment API. Users can now make donations and apply for assistance programs with real payment processing.
+The African Village Foundation app has been fully integrated with PayHero's M-Pesa payment API. Users can now make donations and apply for assistance programs with real payment processing.
 
 ## 🎯 Completed Changes
 
@@ -434,7 +434,7 @@ setup.ps1                 (PowerShell setup - NEW)
 
 ## ✨ Summary
 
-The Sonko Foundation app is now **fully functional** with PayHero payment integration. Users can:
+The African Village Foundation app is now **fully functional** with PayHero payment integration. Users can:
 
 1. ✅ Make donations with real M-Pesa payments
 2. ✅ Apply for assistance programs with payment processing

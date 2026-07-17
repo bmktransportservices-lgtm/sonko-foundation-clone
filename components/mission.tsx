@@ -30,7 +30,7 @@ export function Mission() {
             Championing social progress where compassion meets opportunity.
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
-            The Mike Sonko Foundation exists to stand with vulnerable communities
+            The African Village Foundation exists to stand with vulnerable communities
             — bridging the gap between urgent need and lasting change. We believe
             dignity is a right, not a privilege, and that opportunity should reach
             every doorstep.

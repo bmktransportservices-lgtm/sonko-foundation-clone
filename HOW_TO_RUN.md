@@ -1,4 +1,4 @@
-# 🚀 Running the Mike Sonko Foundation App
+# 🚀 Running the African Village Foundation App
 
 This guide explains how to start and run the project using the provided scripts.
 

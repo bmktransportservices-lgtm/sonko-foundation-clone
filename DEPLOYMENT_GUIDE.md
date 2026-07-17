@@ -1,4 +1,4 @@
-# Mike Sonko Foundation - Deployment & Access Guide
+# African Village Foundation - Deployment & Access Guide
 
 ## 🚀 Current Status
 
